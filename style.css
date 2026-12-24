@@ -266,3 +266,26 @@
 @media(max-width:940px){
  .js .functions .family-grid .family-column.reveal{opacity:1;transform:none;will-change:auto}
 }
+.functions .family-snehal {
+    padding-top: 20px;
+    border-top: 1px solid #c198584d;
+}
+
+@media (max-width: 940px) {
+    .functions .family-grid .family-snehal {
+        order: 6;
+    }
+
+    .functions .family-grid .family-aagrah {
+        order: 7;
+    }
+
+    .functions .family-grid .family-instruments {
+        order: 8;
+    }
+}
+.functions .family-snehal h4 {
+    font-family: var(--sans);
+    font-weight: 700;
+    word-spacing: 4px;
+}
