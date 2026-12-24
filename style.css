@@ -299,3 +299,41 @@
         0 0 0 7px #bd8a45,
         0 12px 32px #9d542e30;
 }
+/* Four click-to-call contacts on the final wedding venue section. */
+.venue-contacts {
+    margin: 25px auto 0;
+    max-width: 390px;
+    padding-top: 18px;
+    border-top: 1px solid #c19858;
+    text-align: center;
+}
+.venue-contacts h4 {
+    font: 600 26px/1.35 var(--serif);
+    color: var(--maroon);
+    margin: 0 0 10px;
+}
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 14px;
+}
+.contact-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 4px 0;
+    font: 600 16px/1.4 var(--sans);
+    color: var(--maroon);
+    text-decoration: none;
+    white-space: nowrap;
+}
+.contact-grid a span {color: #a36b28;}
+.contact-grid a:hover {text-decoration: underline;text-underline-offset: 4px;}
+@media(max-width:700px) {
+    .venue-contacts {max-width:340px;}
+    .contact-grid {gap: 6px 8px;}
+    .contact-grid a {font-size:clamp(13px,4vw,16px);gap:4px;}
+    .venue {padding-bottom:85px;}
+}
