@@ -289,3 +289,13 @@
     font-weight: 700;
     word-spacing: 4px;
 }
+.venue-art {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    border-radius: 14px;
+    border: 2px solid #b68444;
+    box-shadow:
+        0 0 0 5px #f7ddb0,
+        0 0 0 7px #bd8a45,
+        0 12px 32px #9d542e30;
+}
